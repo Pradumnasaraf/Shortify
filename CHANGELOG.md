@@ -1,3 +1,12 @@
+## [1.2.4](https://github.com/Pradumnasaraf/Shortify/compare/v1.2.3...v1.2.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** drop pull_request_target from greetings, now blocked by GitHub ([#18](https://github.com/Pradumnasaraf/Shortify/issues/18)) ([5412058](https://github.com/Pradumnasaraf/Shortify/commit/5412058d6dcd3b91bffd9d291bb0529ba7420bbd))
+
+
+
 ## [1.2.3](https://github.com/Pradumnasaraf/Shortify/compare/v1.2.2...v1.2.3) (2026-07-16)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * add unit tests ([#3](https://github.com/Pradumnasaraf/Shortify/issues/3)) ([314a3fe](https://github.com/Pradumnasaraf/Shortify/commit/314a3fe3a8564b380d3ff51c5fef1ce330a7d14b))
-
-
-
-## [1.1.2](https://github.com/Pradumnasaraf/Shortify/compare/v1.1.1...v1.1.2) (2023-05-16)
-
-
-### Bug Fixes
-
-* module name in go.mod and in imports ([3515261](https://github.com/Pradumnasaraf/Shortify/commit/3515261233d70914b0e47c43bf1df54cc7bcad3e))
 
 
 
